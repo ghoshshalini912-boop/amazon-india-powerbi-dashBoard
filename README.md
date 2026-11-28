@@ -33,7 +33,7 @@ analysing Amazon India sales and business performance.
 ## 5. Dashboard preview
 
 ### Executive Overview
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/executiveoverview.png)
 
 ### Additional Dashboard Pages
 - **Sales & Profit Analysis:** ![Sales & Profit Analysis](screenshots/sales-and-profit-analysis.png)
