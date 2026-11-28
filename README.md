@@ -1,7 +1,7 @@
 # Amazon India Sales Dashboard
 **Student's Name:** 
 SHALINI GHOSH 
-**Tools Used:**
+## Tools Used: ##
 - Microsoft Power BI
 - Microsoft Excel
 - DAX
