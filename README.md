@@ -1,4 +1,4 @@
-# Amazon India Power BI Dashboard
+# Amazon India Sales Dashboard
 **Student's Name:** 
 SHALINI GHOSH 
 **Tools Used:**
