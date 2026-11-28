@@ -33,13 +33,12 @@ analysing Amazon India sales and business performance.
 ## 5. Dashboard preview
 
 ### Executive Overview
-![Dashboard](screenshots/executiveoverview.png)
+!![Dashboard](executive%20overview.png)
 
 ### Additional Dashboard Pages
-- **Sales & Profit Analysis:** ![Sales & Profit Analysis](screenshots/sales-and-profit-analysis.png)
-- **Product & Order Insights:** ![Product & Order Insights](screenshots/product-and-order-insights.png)
-- **Payment & Operations:** ![Payment & Operations](screenshots/payment.png)
-
+- **Sales & Profit Analysis:** ![Sales & Profit Analysis](sales%20and%20profit%20analysis.png)
+- **Product & Order Insights:** ![Product & Order Insights](product%20and%20order%20insights.png)
+- **Payment & Operations:** ![Payment & Operations](payment.png)
 ## 6. Key findings
 1. **Overall Business Scale & Margin:** Across **10,000 orders** (**25,000 units sold**) from January 2024 to August 2026, Amazon India generated **₹155.79M** in Total Sales and **₹33.17M** in Total Profit, maintaining a healthy overall **Profit Margin of 21%** and an **Average Order Value of ₹15.58K**.
 2. **Electronics & Mobiles Dominates Revenue & Volume:** **Electronics & Mobiles** is the single largest category, generating over **₹110M** in sales (roughly **70%+** of total revenue) and **3,050 orders**, led by high-ticket items such as **Laptop Backpacks**, **Power Banks (20000mAh)**, **5G Smartphones**, and **Wireless Earbuds**. By contrast, **Pantry & Groceries** accounts for the smallest share at **990 orders** (**32.4%** of top category volume).
